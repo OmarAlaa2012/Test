@@ -2,15 +2,22 @@
   command = "npm run build"
   publish = "dist"
 
+# Copy form.html to the build directory
+[[plugins]]
+  package = "@netlify/plugin-functions"
+
+# Handle form.html route
 [[redirects]]
-  from = "/form"
+  from = "/form.html"
   to = "/form.html"
   status = 200
 
+# Handle all other routes
 [[redirects]]
   from = "/*"
   to = "/index.html"
   status = 200
+  force = true
 
 [[headers]]
   for = "/*"

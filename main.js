@@ -11,12 +11,10 @@ document.addEventListener('DOMContentLoaded', () => {
       
       // Navigate to the form page
       console.log('Continue button clicked - redirecting to verification form');
-
-      // Get the base URL for the site
-      const baseUrl = window.location.origin;
       
       setTimeout(() => {
-        window.location.href = `${baseUrl}/form.html`;
+        // Use relative path and handle SPA routing
+        window.location.replace('/form.html');
       }, 200);
     });
   }
