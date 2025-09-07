@@ -1,10 +1,11 @@
 [build]
   command = "npm run build"
   publish = "dist"
+  environment = { NODE_VERSION = "18.17.0" }
 
-# Copy form.html to the build directory
-[[plugins]]
-  package = "@netlify/plugin-functions"
+[build.environment]
+  NODE_VERSION = "18.17.0"
+  NPM_VERSION = "9.6.7"
 
 # Handle form.html route
 [[redirects]]
